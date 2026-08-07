@@ -11,8 +11,8 @@
 
 **Back-End**
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,flask" height="36"/> <br/>
-  <img src="https://skillicons.dev/icons?i=bun,django,laravel,express" height="36"/>
+  <img src="https://skillicons.dev/icons?i=nestjs,fastapi,actix" height="36"/>
+  <img src="gin_icon_square.png" height="36"/>
 </p>
 
 **Databases**
