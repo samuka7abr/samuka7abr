@@ -6,7 +6,7 @@
 ### Tech Stack
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,go,python,c" height="36"/>
+  <img src="https://skillicons.dev/icons?i=go,rust,ts,python" height="36"/>
 </p>
 
 **Back-End**
