@@ -1,57 +1,45 @@
+<div align="center">
+
 # Samuel Abrão
 
-**Software Engineer · DevOps · CyberSec**
----
- 
-### Tech Stack
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=go,rust,ts,python" height="36"/>
-</p>
+****Infrastructure · Cloud · Backend****
 
-**Back-End**
-<p>
-  <img src="https://skillicons.dev/icons?i=nestjs,fastapi,actix" height="36"/>
-  <img src="gin_icon_square.png" height="36"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Languages</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=go,ts,rust,c,python" height="36"/>
+    </td>
+    <td align="center" width="50%">
+      <b>Back-End & Messaging</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nestjs,fastapi" height="36"/>
+      <img src="gin_icon_square.png" height="36" alt="Gin"/>
+      <img src="https://skillicons.dev/icons?i=kafka,rabbitmq" height="36"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Databases</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,dynamodb" height="36"/>
+    </td>
+    <td align="center">
+      <b>Cloud & IaC</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible,linux" height="36"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Containers & GitOps</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes" height="36"/>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/argocd/argocd-original.svg" height="36" alt="Argo CD"/>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/helm/helm-original.svg" height="36" alt="Helm"/>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/istio/istio-original.svg" height="36" alt="Istio"/>
+    </td>
+    <td align="center">
+      <b>CI/CD & Observability</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=githubactions,gitlab,jenkins,prometheus,grafana" height="36"/>
+    </td>
+  </tr>
+</table>
 
-**Databases**
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch" height="36"/>
-</p>
-
-**DevOps & Infrastructure**
-<p>
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,grafana,terraform" height="36"/> <br/>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,prometheus" height="36"/>
-</p>
-
-**OS**
-<p>
-  <img src="https://skillicons.dev/icons?i=redhat,debian,windows,kali" height="36"/>
-</p>
-
----
-<!--
-### GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-stats-gilt-eta.vercel.app/api?username=samuka7abr&show_icons=true&include_all_commits=true&theme=dark&count_private=true"/>
-  <img height="180em" src="https://github-stats-gilt-eta.vercel.app/api/top-langs/?username=samuka7abr&langs_count=188&layout=compact&theme=dark&hide=markdown,jupyter%20notebook,tex,plpgsql,css,html,php,java,lua,javascript,GDB,Mako"/>
-
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=samuka7abr&theme=react-dark" width="100%" alt="Contribution Graph" />
-  </p>
 </div>
-
----
--->
-
-
-<details>
-<summary><b>📫 Contact</b></summary>
-<br/>
-
-[Email](mailto:abrao.sam.2006@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samuel-abr%C3%A3o-0655a12ba/) · [Portfolio](https://samuelabrao.is-a.dev)
-
-</details>
